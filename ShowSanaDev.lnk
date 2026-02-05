@@ -1,0 +1,6 @@
+FROM LIB:c.o "SANA2.o"+"GUI.o"+"Timer.o"+"Utils.o"+"ShowSanaDev.o"
+TO "ShowSanaDev"
+LIB LIB:amiga.lib LIB:scmnb.lib
+    LIB:scnb.lib LIB:amiga.lib
+NOICONS
+
